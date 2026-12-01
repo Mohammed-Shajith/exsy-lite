@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>exsylite</title>
+<meta name="description" content="exsylite - add payments by hand and see where your money goes.">
+<meta name="theme-color" content="#F1F5E8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="exsylite">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/SpaceGrotesk-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>
+  // The look chosen last time, before anything paints (light by default).
+  try {
+    var t = localStorage.getItem('exsylite-theme');
+    if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view" class="page" aria-live="polite"></main>
+
+  <div class="bottomfade" aria-hidden="true"></div>
+  <nav class="dock" aria-label="Main">
+    <div class="tabbar" role="tablist">
+      <button class="tab" data-tab="home" role="tab" aria-label="Home"></button>
+      <button class="tab" data-tab="insights" role="tab" aria-label="Insights"></button>
+      <button class="tab" data-tab="accounts" role="tab" aria-label="Accounts"></button>
+      <button class="tab" data-tab="settings" role="tab" aria-label="Settings"></button>
+    </div>
+    <button class="fab" id="fab" aria-label="Add a payment"></button>
+  </nav>
+
+  <div id="sheet-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">exsylite needs JavaScript turned on.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

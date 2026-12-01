@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="228" class="mascot pose-boxes" viewBox="0 -18 200 228" role="img" aria-label="exsy fox">
+      <style>
+.m-shadow{fill:rgba(0,0,0,.22)}
+.m-body{animation:mbob 2.6s ease-in-out infinite;transform-origin:100px 198px}
+.m-eyes{animation:blink 4.5s infinite;transform-origin:100px 93px}
+.m-wave{animation:wave 1.2s ease-in-out infinite;transform-origin:129px 150px}
+.m-float{animation:mfloat 2.2s ease-in-out infinite}
+.m-pop{animation:pop 2.4s ease infinite;transform-origin:150px 66px}
+.m-tick{stroke-dasharray:20;animation:tick 2.4s ease infinite}
+.m-bob2{animation:mfloat 1.8s ease-in-out infinite}
+.m-spark{animation:twinkle 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.m-tail{animation:tail 2.4s ease-in-out infinite;transform-origin:124px 172px}
+.pose-cheer .m-body{animation:hop .9s ease-in-out infinite}
+@keyframes mbob{50%{transform:translateY(-4px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes wave{50%{transform:rotate(-16deg)}}
+@keyframes mfloat{50%{transform:translateY(-5px)}}
+@keyframes pop{0%{transform:scale(0);opacity:0}15%,80%{transform:scale(1);opacity:1}100%{transform:scale(.9);opacity:0}}
+@keyframes tick{0%{stroke-dashoffset:20}30%,100%{stroke-dashoffset:0}}
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes tail{50%{transform:rotate(-7deg)}}
+@keyframes hop{50%{transform:translateY(-10px)}}
+</style><defs>
+        <radialGradient id="fx5-fur" cx=".35" cy=".28" r=".85">
+          <stop offset="0" stop-color="#C9DB5A"/><stop offset=".45" stop-color="#6DB75C"/><stop offset="1" stop-color="#215817"/>
+        </radialGradient>
+        <radialGradient id="fx5-cream" cx=".5" cy=".3" r=".8">
+          <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F7E4"/>
+        </radialGradient>
+        <linearGradient id="fx5-ear" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#154513"/><stop offset=".3" stop-color="#154513"/><stop offset=".42" stop-color="#7DBE4A"/><stop offset="1" stop-color="#5F9933"/>
+        </linearGradient>
+        <linearGradient id="fx5-tail" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#215817"/><stop offset=".6" stop-color="#7DBE4A"/><stop offset="1" stop-color="#C5EBA3"/>
+        </linearGradient>
+        <linearGradient id="fx5-arm" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6DB75C"/><stop offset="1" stop-color="#5F9933"/>
+        </linearGradient>
+      </defs>
+      <ellipse class="m-shadow" cx="100" cy="200" rx="46" ry="7"/>
+      <g class="m-body">
+        <g class="m-tail">
+          <path d="M122 178 C162 188 186 150 172 116 C166 101 150 99 146 113 C158 132 150 160 120 166 Z" fill="url(#fx5-tail)"/>
+          <path d="M172 116 C166 101 150 99 146 113 C152 119 162 121 172 116 Z" fill="url(#fx5-cream)"/>
+        </g>
+        <ellipse cx="84" cy="192" rx="13" ry="8" fill="#154513"/><ellipse cx="116" cy="192" rx="13" ry="8" fill="#154513"/>
+        <ellipse cx="100" cy="164" rx="34" ry="31" fill="url(#fx5-fur)"/>
+        <ellipse cx="100" cy="172" rx="21" ry="20" fill="url(#fx5-cream)"/>
+        <circle cx="100" cy="170" r="9.5" fill="#F9ECC7" stroke="#5F9933" stroke-width="1.5"/>
+        <g transform="translate(100 170) scale(0.021)"><path d="M -306.0 -124.0 L -116.0 -124.0 L -32.5 -40.5 Q -24.0 -32.0 -15.5 -40.5 L 148.0 -204.0 L 338.0 -204.0 L 192.0 -58.0 L 44.5 -58.0 Q 32.5 -58.0 24.0 -49.5 L -39.0 13.5 Q -47.5 22.0 -59.5 22.0 L -160.0 22.0 Z M 306.0 124.0 L 116.0 124.0 L 32.5 40.5 Q 24.0 32.0 15.5 40.5 L -148.0 204.0 L -338.0 204.0 L -192.0 58.0 L -44.5 58.0 Q -32.5 58.0 -24.0 49.5 L 39.0 -13.5 Q 47.5 -22.0 59.5 -22.0 L 160.0 -22.0 Z" fill="#3B901A"/></g>
+        <ellipse cx="100" cy="135" rx="34" ry="8" fill="#154513" opacity=".28"/>
+        <path d="M60 80 L52 30 Q54 22 61 27 L94 58 Z" fill="url(#fx5-ear)"/>
+        <path d="M140 80 L148 30 Q146 22 139 27 L106 58 Z" fill="url(#fx5-ear)"/>
+        <path d="M64 70 L60 44 L82 60 Z" fill="#D5EBBA" opacity=".9"/><path d="M136 70 L140 44 L118 60 Z" fill="#D5EBBA" opacity=".9"/>
+        <ellipse cx="100" cy="94" rx="53" ry="44" fill="url(#fx5-fur)"/>
+        <path d="M54 104 Q60 134 100 136 Q140 134 146 104 Q128 117 113 110 Q105 105 100 105 Q95 105 87 110 Q72 117 54 104 Z" fill="url(#fx5-cream)"/>
+        <ellipse cx="78" cy="66" rx="17" ry="8" fill="#FFFFFF" opacity=".28" transform="rotate(-22 78 66)"/>
+        <g class="m-eyes">
+          <ellipse cx="80" cy="93" rx="8.5" ry="10.5" fill="#0F300E"/><ellipse cx="120" cy="93" rx="8.5" ry="10.5" fill="#0F300E"/>
+          <circle cx="83" cy="88" r="3.2" fill="#FFFFFF"/><circle cx="123" cy="88" r="3.2" fill="#FFFFFF"/>
+          <circle cx="77.5" cy="97" r="1.4" fill="#FFFFFF" opacity=".7"/><circle cx="117.5" cy="97" r="1.4" fill="#FFFFFF" opacity=".7"/>
+        </g>
+        <ellipse cx="100" cy="111" rx="6.5" ry="4.8" fill="#0F300E"/><ellipse cx="98" cy="109.5" rx="2" ry="1.2" fill="#FFFFFF" opacity=".5"/>
+        <path d="M93 118 Q96.5 122 100 118 Q103.5 122 107 118" stroke="#0F300E" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="66" cy="112" rx="7" ry="4.5" fill="#FF3D6E" opacity=".28"/><ellipse cx="134" cy="112" rx="7" ry="4.5" fill="#FF3D6E" opacity=".28"/>
+        <g class="m-bob2"><rect x="66" y="156" width="32" height="32" rx="7" fill="#3B901A"/><rect x="74" y="164" width="16" height="4" rx="2" fill="#EEF6EF"/></g>
+          <g class="m-bob2" style="animation-delay:.3s"><rect x="102" y="150" width="32" height="32" rx="7" fill="#C9DB5A"/><rect x="110" y="158" width="16" height="4" rx="2" fill="#FFFFFF"/></g><path d="M71 152 Q70 172 88 175" fill="none" stroke="url(#fx5-arm)" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="88" cy="175" r="8" fill="#154513"/><circle cx="86" cy="172" r="2.5" fill="#FFFFFF" opacity=".25"/><path d="M129 152 Q130 172 112 175" fill="none" stroke="url(#fx5-arm)" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="112" cy="175" r="8" fill="#154513"/><circle cx="110" cy="172" r="2.5" fill="#FFFFFF" opacity=".25"/>
+      </g>
+    </svg>
